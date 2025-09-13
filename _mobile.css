@@ -1,0 +1,88 @@
+@media (min-width: 375px) and (max-width: 767px) {
+  .top {
+    height: 735px;
+    background-image: url(./img/Rectangle1_mob.png);
+  }
+  .center {
+    padding-left: calc(50% - 171px);
+    padding-right: calc(50% - 171px);
+  }
+  .header {
+    align-items: center;
+    padding-left: 15px;
+  }
+  .header__heading {
+    color: #FFF;
+    text-align: center;
+    font-family: Montserrat;
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    margin-top: 238px;
+  }
+  .header__text {
+    color: #FFF;
+    text-align: center;
+    font-family: Montserrat;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 22px;
+    width: 343px;
+  }
+  .header__text_big {
+    color: #FFF;
+    font-family: Montserrat;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 22px;
+  }
+  .for {
+    grid-template-columns: repeat(1, 1fr);
+  }
+  .for__item {
+    grid-column: span 1;
+    padding-left: 14px;
+  }
+  .game__content {
+    gap: 64px;
+    padding-top: 51px;
+    padding-bottom: 85px;
+  }
+  .game__info {
+    align-items: center;
+  }
+  .game__heading {
+    color: #FFF;
+    text-align: center;
+    font-family: Montserrat;
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+  }
+  .game__text {
+    color: #FFF;
+    text-align: center;
+    font-family: Montserrat;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 22px;
+  }
+  .game__img {
+    display: none;
+  }
+  .game__img_mob {
+    display: block;
+  }
+  .lastGame {
+    background-image: url(./img/lastGame_mob.jpg);
+  }
+  .lastGame__content {
+    padding-top: 51px;
+    padding-bottom: 487px;
+  }
+}/*# sourceMappingURL=_mobile.css.map */
